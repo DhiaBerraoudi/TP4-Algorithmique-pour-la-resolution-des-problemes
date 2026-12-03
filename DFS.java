@@ -1,7 +1,7 @@
 import java.io.File;
 import java.util.Scanner;
 
-public class Exercice {
+public class DFS {
     static int n;              
     static double[] x, y;      
     static int[] chemin;     

@@ -1,13 +1,15 @@
 # TP4 - Algorithmique pour la résolution des problèmes
 
-Ce projet contient les solutions des exercices du TP4 réalisés en Java.
+Ce projet contient les solutions des exercices du TP4 réalisées en Java.
 
 ## Structure du projet
 
-- `Exercice.java` : programme principal Java
-- `question1.txt` : données ou énoncé associé à la première question
-- `us_capitals.txt` : fichier contenant les capitales des États américains
-- `build/Exercice.class` : fichier compilé Java
+- `DFS.java` : parcours DFS pour la deuxième question
+- `AStar.java` : algorithme A\* pour la troisième question
+- `Edge.java` : représentation d'une arête utilisée par les graphes
+- `Kruskal.java` : algorithme de Kruskal utilisé par l'heuristique de A\*
+- `question1.txt` : Modélisation constructive du probleme
+- `us_capitals.txt` : fichier contenant les coordonnées des capitales américaines
 - `README.md` : documentation du projet
 
 ## Prérequis
@@ -20,12 +22,19 @@ Ce projet contient les solutions des exercices du TP4 réalisés en Java.
 Depuis le dossier du projet :
 
 ```bash
-javac Exercice.java
-
+javac DFS.java AStar.java Edge.java Kruskal.java
 ```
-## Exécusion
+
+## Exécution
+
+### Question 2 — Parcours DFS
 
 ```bash
-java Exercice
+java DFS
+```
 
+### Question 3 — Algorithme A\*
+
+```bash
+java AStar
 ```

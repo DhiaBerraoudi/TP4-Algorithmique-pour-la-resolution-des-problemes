@@ -27,7 +27,7 @@ public class Exercice {
     }
 
     public static void main(String[] args) throws Exception {
-        n = 10;                         
+        n = 30;                         
         x = new double[n];
         y = new double[n];
         chemin = new int[n];
